@@ -20,7 +20,7 @@ To update the user image to the google account image, you need to uncomment 3 li
 
 Be shower that Authentication class have the method 
 
-      `//get session varible photo  public function getPhoto(){ return $_SESSION['foto']; }`
+`//get session varible photo  public function getPhoto(){ return $_SESSION['foto']; }` 
 
 ## 4. LayerDB
 
