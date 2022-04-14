@@ -2,7 +2,7 @@
 
 If you want to keep photos of users in the database, you can implement a special function.
 
-1. Update the Users class
+## 1. Update the Users class
 
 Add a line:
 
@@ -10,7 +10,7 @@ Add a line:
 
 in `public $instrucaoSQL = array` 
 
-2. Change ControllerUser
+## 2. Change ControllerUser
 
 To update the user image to the google account image, you need to uncomment 3 lines in getAthentication()
 
