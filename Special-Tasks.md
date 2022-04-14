@@ -9,3 +9,17 @@ Add a line:
 `"photoUpdate" => 'UPDATE base_utilizadores SET photo = :photo WHERE id = :id AND (photo <> :photo)'`
 
 in `public $instrucaoSQL = array` 
+
+2. Change ControllerUser
+
+To update the user image to the google account image, you need to uncomment 3 lines in getAthentication()
+
+`public function getAutentication(){`
+    `$aut=new Authentication();`
+    `$aut->getAuthentication();`
+    `echo $aut->webService();`
+    `$p['id']=$aut->getIdUser();`
+    `$p['photo']=$aut->getPhoto();`
+    `$update=new Users("photoUpdate",$p);`
+  
+ 	`}`
