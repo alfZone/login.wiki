@@ -16,6 +16,12 @@ To update the user image to the google account image, you need to uncomment 3 li
 
 `public function getAutentication(){ $aut=new Authentication(); $aut->getAuthentication(); echo $aut->webService(); $p['id']=$aut->getIdUser(); $p['photo']=$aut->getPhoto(); $update=new Users("photoUpdate",$p);}`  
 
+## 3. Change class Authentication
+
+Be shower that Authentication class have the method 
+
+      `//get session varible photo  public function getPhoto(){ return $_SESSION['foto']; }`
+
 ## 3. LayerDB
 
 Be shower that you have the last version of LayerDB.php class.
