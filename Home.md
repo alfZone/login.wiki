@@ -6,7 +6,23 @@ Setup Google Login
 
 # classes Users and Authentication
 
-classes Users.php and Authentication.php
+The two class Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
+
+`namespace classes\chat;`
+
+`use classes\db\LayerDB;`
+
+The User and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.
+
+**a.** The Users class must have a mysql statement to display a list of valid users for the site
+
+"listOfUsers" => 'SELECT id, name FROM tableUsers WHERE block=0 order by name'
+
+If name is't the name of the field for users name mask as name for more compatability
+
+for exemple:
+
+"listOfUsers" => 'SELECT id, nameOfUser as name FROM tableUsers WHERE block=0 order by nameOfUser '
 
 # ControllerUser.php
  
