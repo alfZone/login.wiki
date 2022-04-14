@@ -14,9 +14,7 @@ in `public $instrucaoSQL = array`
 
 To update the user image to the google account image, you need to uncomment 3 lines in getAthentication()
 
-`public function getAutentication(){` 
-
-    `$aut=new Authentication();` 
+`public function getAutentication(){ $aut=new Authentication();` 
 
     `$aut->getAuthentication();` 
 
