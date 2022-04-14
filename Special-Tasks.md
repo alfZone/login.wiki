@@ -29,3 +29,7 @@ To update the user image to the google account image, you need to uncomment 3 li
     `$update=new Users("photoUpdate",$p);`
  
  	`}`
+
+## 3. LayerDB
+
+Be shower that you have the last version of LayerDB.php class.
