@@ -70,6 +70,7 @@ The logged page must have two HTML elements to recebe user photo and name.
 And need also a call to the script for update the elements
 
 `<script src="/js/code/valida.js"></script>`
+
   `<script>`
     `renderAutentica();`
   `</script>`
