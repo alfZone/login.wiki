@@ -14,21 +14,21 @@ in `public $instrucaoSQL = array`
 
 To update the user image to the google account image, you need to uncomment 3 lines in getAthentication()
 
-`public function getAutentication(){
+`public function getAutentication(){` 
 
-    $aut=new Authentication();`
+    `$aut=new Authentication();` 
 
-    `$aut->getAuthentication();`
+    `$aut->getAuthentication();` 
 
-    `echo $aut->webService();`
+    `echo $aut->webService();` 
 
-    `$p['id']=$aut->getIdUser();`
+    `$p['id']=$aut->getIdUser();` 
 
-    `$p['photo']=$aut->getPhoto();`
+    `$p['photo']=$aut->getPhoto();` 
 
-    `$update=new Users("photoUpdate",$p);`
+    `$update=new Users("photoUpdate",$p);` 
  
- 	`}`
+ 	`}` 
 
 ## 3. LayerDB
 
