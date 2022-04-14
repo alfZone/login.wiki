@@ -6,7 +6,7 @@ If you want to keep photos of users in the database, you can implement a special
 
 Add a line:
 
-`"photoUpdate" => 'UPDATE base_utilizadores SET photo = :photo WHERE id = :id AND (photo <> :photo)'`
+`"photoUpdate" => 'UPDATE **yourTableUsers** SET **yourPhotoField** = :photo WHERE id = :id AND (**yourPhotoField** <> :photo)'`
 
 in `public $instrucaoSQL = array` 
 
