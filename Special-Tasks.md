@@ -22,6 +22,6 @@ Be shower that Authentication class have the method
 
       `//get session varible photo  public function getPhoto(){ return $_SESSION['foto']; }`
 
-## 3. LayerDB
+## 4. LayerDB
 
 Be shower that you have the last version of LayerDB.php class.
