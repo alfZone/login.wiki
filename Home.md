@@ -63,12 +63,14 @@ A js file (chat.js) must be added to /js/code folder to provide funcions to do a
 The logged page must have two HTML elements to recebe user photo and name.
 
  `<img src="https://www.esmonserrate.org/images/user.png" alt="AdminLTE Logo" id="photo" class="brand-image img-circle elevation-3" style="opacity: .8">`
+
  `<span class="brand-text font-weight-light" ><small id="name">Administração</small></span>`
 
 
 And need also a call to the script for update the elements
 
 `<script src="/js/code/valida.js"></script>`
+
   `<script>`
     `renderAutentica();`
   `</script>`
