@@ -4,6 +4,11 @@ Setup Google Login
 
 # Copy Files
 
+# classes Users and Authentication
+
+classes Users.php and Authentication.php
+
+# ControllerUser.php
  
 # Valida.js
 
