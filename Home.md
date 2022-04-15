@@ -8,7 +8,7 @@ Setup Google Login
 
 The two class Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
 
-`namespace classes\chat;`
+`namespace classes\db;`
 
 `use classes\db\LayerDB;`
 
