@@ -12,9 +12,20 @@ in `public $instrucaoSQL = array`
 
 ## 2. Change ControllerUser
 
-To update the user image to the google account image, you need to uncomment 3 lines in getAthentication()
+To update the user image to the google account image, you need to uncomment 5 lines in getAthentication()
 
-`public function getAutentication(){ $aut=new Authentication(); $aut->getAuthentication(); echo $aut->webService(); $p['id']=$aut->getIdUser(); $p['photo']=$aut->getPhoto(); $update=new Users("photoUpdate",$p);}`  
+`public function getAutentication(){
+    $aut=new Authentication();
+    $aut->getAuthentication();
+    //uncomment the next 5 lines for update google photo on database
+    if ($aut->isLoged()){
+      $p['id']=$aut->getIdUser();
+      $p['photo']=$aut->getPhoto();
+      $update=new Users("photoUpdate",$p);
+    }
+    
+    echo $aut->webService();
+ 	}`  
 
 ## 3. Change class Authentication
 
