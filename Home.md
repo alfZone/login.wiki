@@ -2,6 +2,13 @@ Welcome to the login wiki!
 
 Setup Google Login
 
+#Concept
+
+The following image depicts a conceptual model for Google authentication. When a client submits an email and password, the authentication process is forwarded to Google's OAuth 2.0 system to confirm whether the email and password correspond to a registered user. If successful, a token is generated for the web application, which must have been previously registered. Subsequently, the token and the email are transmitted to the server by Google's OAuth 2.0 system. Initially, on the server side, the token undergoes validation, followed by a check of the email's existence in the database. If everything checks out, a session variable is established, and the user is redirected from the login page to the authenticated page. Conversely, if the login credentials are invalid, a "no permission" page is presented.
+
+![autenticação Google](https://github.com/alfZone/login/assets/47450247/e4e3129b-1970-47c5-87a8-0f35ec1e0118)
+
+
 # Copy Files
 
 # classes Users and Authentication
