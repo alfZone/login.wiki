@@ -1,6 +1,4 @@
-Welcome to the login wiki!
-
-Setup Google Login
+**#Welcome to the Login Google wiki!**
 
 #Concept
 
