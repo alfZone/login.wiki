@@ -47,6 +47,9 @@ window.onload = function() {
 }
 ```
 
+
+In line 36, in` $.post('/api/loginValidation', data, function(response)`, you should specify the API that validates the token and email for authentication validation.
+
 ## classes Users and Authentication
 
 The two class Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
