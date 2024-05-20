@@ -13,13 +13,37 @@ The following image depicts a conceptual model for Google authentication. When a
 
 The necessary files are located inside the `src ` (source) folder. There is a simple login template with a minimal number of files and a version adapted to my framework. In this section, I will explain each of the required files.
 
-# index.html
+## index.html
 
 The `index.html` file is an example of a login page. It includes 6 JavaScript scripts that I will explain next. 
 * `"https://accounts.google.com/gsi/client"` and `"https://apis.google.com/js/platform.js"` are scripts provided by Google and are necessary for Google login. 
 * The `"jwt-decode.js"` script contains two functions used to decode the token received after logging in with Google. 
 * The `"/js/code/config.js"` file contains general configurations. 
 * And the `"/js/code/loginGoogle.js"` file is a class responsible for encapsulating all the methods required for authentication.
+
+## loginGoogle.js
+
+Google associates the creation of the authentication token with the domain where the application is running. This is done at https://console.cloud.google.com/apis/dashboard, where you need to create credentials for Google authentication. During this process, two parameters are provided: 
+* the client ID, which must be added to `loginGoogle.js`, and 
+* the client secret, which is used to decode the token and should not be visible to the site's clients, as it must run on the server. 
+
+In the loginGoogle.js file, the Google ID that authorizes authentication on the domain needs to be provided.
+
+`window.onload = function() {`
+  `var lg = new loginGoogle();`
+  `google.accounts.id.initialize({`
+    `client_id: **"ID_GOOGLE_CLIENTE"**,`
+    `callback: lg.handleCredentialResponse`
+  `});`
+  `google.accounts.id.renderButton(`
+    `document.getElementById("buttonDiv"), //name of the div within the button`
+    `{`
+      `theme: "filled_blue",`
+      `size: "large"`
+    `} // customization attributes`
+  `);`
+  `google.accounts.id.prompt(); // also display the One Tap dialog`
+`}`
 
 
 # classes Users and Authentication
