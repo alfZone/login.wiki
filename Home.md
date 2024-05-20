@@ -29,7 +29,8 @@ Google associates the creation of the authentication token with the domain where
 
 In the loginGoogle.js file, the Google ID that authorizes authentication on the domain needs to be provided.
 
-```window.onload = function() {
+```
+window.onload = function() {
   var lg = new loginGoogle();
   google.accounts.id.initialize({
     client_id: "ID_GOOGLE_CLIENTE",
@@ -43,11 +44,10 @@ In the loginGoogle.js file, the Google ID that authorizes authentication on the 
     } // customization attributes
   );
   google.accounts.id.prompt(); // also display the One Tap dialog
-}`
+}```
 
 
-
-# classes Users and Authentication
+## classes Users and Authentication
 
 The two class Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
 
