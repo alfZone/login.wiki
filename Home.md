@@ -29,7 +29,7 @@ Google associates the creation of the authentication token with the domain where
 
 In the loginGoogle.js file, the Google ID that authorizes authentication on the domain needs to be provided.
 
-`window.onload = function() {
+`window.onload = function() {<br>
   var lg = new loginGoogle();
   google.accounts.id.initialize({
     client_id: "ID_GOOGLE_CLIENTE",
