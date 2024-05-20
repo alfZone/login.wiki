@@ -10,6 +10,9 @@ The following image depicts a conceptual model for Google authentication. When a
 
 # Copy Files
 
+
+The necessary files are located inside the `src ` (source) folder. There is a simple login template with a minimal number of files and a version adapted to my framework. In this section, I will explain each of the required files.
+
 # index.html
 
 The `index.html` file is an example of a login page. It includes 6 JavaScript scripts that I will explain next. 
