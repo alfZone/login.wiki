@@ -44,8 +44,8 @@ window.onload = function() {
     } // customization attributes
   );
   google.accounts.id.prompt(); // also display the One Tap dialog
-}```
-
+}
+```
 
 ## classes Users and Authentication
 
