@@ -43,7 +43,7 @@ In the loginGoogle.js file, the Google ID that authorizes authentication on the 
     } // customization attributes
   );
   google.accounts.id.prompt(); // also display the One Tap dialog
-}```
+}`
 
 
 
