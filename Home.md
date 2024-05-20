@@ -32,18 +32,31 @@ In the loginGoogle.js file, the Google ID that authorizes authentication on the 
 `window.onload = function() {`
 
   `var lg = new loginGoogle();`
+
   `google.accounts.id.initialize({`
-    `client_id: **"ID_GOOGLE_CLIENTE"**,`
+
+    `client_id: "ID_GOOGLE_CLIENTE",`
+
     `callback: lg.handleCredentialResponse`
+
   `});`
+
   `google.accounts.id.renderButton(`
+
     `document.getElementById("buttonDiv"), //name of the div within the button`
+
     `{`
+
       `theme: "filled_blue",`
+
       `size: "large"`
+
     `} // customization attributes`
+
   `);`
+
   `google.accounts.id.prompt(); // also display the One Tap dialog`
+
 `}`
 
 
