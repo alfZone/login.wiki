@@ -30,33 +30,21 @@ Google associates the creation of the authentication token with the domain where
 In the loginGoogle.js file, the Google ID that authorizes authentication on the domain needs to be provided.
 
 `window.onload = function() {
-  var lg = new loginGoogle();`
+  var lg = new loginGoogle();
+  google.accounts.id.initialize({
+    client_id: "ID_GOOGLE_CLIENTE",
+    callback: lg.handleCredentialResponse
+  });
+  google.accounts.id.renderButton(
+    document.getElementById("buttonDiv"), //name of the div within the button
+    {
+      theme: "filled_blue",
+      size: "large"
+    } // customization attributes
+  );
+  google.accounts.id.prompt(); // also display the One Tap dialog
+}`
 
-  `google.accounts.id.initialize({`
-
-    `client_id: "ID_GOOGLE_CLIENTE",`
-
-    `callback: lg.handleCredentialResponse`
-
-  `});`
-
-  `google.accounts.id.renderButton(`
-
-    `document.getElementById("buttonDiv"), //name of the div within the button`
-
-    `{`
-
-      `theme: "filled_blue",`
-
-      `size: "large"`
-
-    `} // customization attributes`
-
-  `);`
-
-  `google.accounts.id.prompt(); // also display the One Tap dialog`
-
-`}`
 
 
 # classes Users and Authentication
