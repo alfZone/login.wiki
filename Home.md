@@ -15,11 +15,7 @@ The necessary files are located inside the `src ` (source) folder. There is a si
 
 ## index.html
 
-The `index.html` file is an example of a login page. It includes 6 JavaScript scripts that I will explain next. 
-* `"https://accounts.google.com/gsi/client"` and `"https://apis.google.com/js/platform.js"` are scripts provided by Google and are necessary for Google login. 
-* The `"jwt-decode.js"` script contains two functions used to decode the token received after logging in with Google. 
-* The `"/js/code/config.js"` file contains general configurations. 
-* And the `"/js/code/loginGoogle.js"` file is a class responsible for encapsulating all the methods required for authentication.
+The `index.html` file is an example of a login page. It includes 1 JavaScript scripts `"https://accounts.google.com/gsi/client"` provided by Google and are necessary for Google login. 
 
 ## loginGoogle.js
 
