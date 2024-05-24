@@ -15,7 +15,29 @@ The necessary files are located inside the `src ` (source) folder. There is a si
 
 ## index.html
 
-The `index.html` file is an example of a login page. It includes 1 JavaScript scripts `"https://accounts.google.com/gsi/client"` provided by Google and are necessary for Google login. 
+The `index.html` file is an example of a login page. It includes a JavaScript scripts `"https://accounts.google.com/gsi/client"` provided by Google and are necessary for Google login. 
+
+Include 2 <div> for configure the app identity (https://developers.google.com/identity/gsi/web/guides/display-button?hl=pt-br for more information)
+
+```
+<div id="g_id_onload"
+        data-client_id="YOUR_GOOGLE_CLIENT_ID"
+        data-login_uri="https://your.domain/your_login_endpoint"
+        data-auto_prompt="false">
+    </div>
+    <div class="g_id_signin"
+        data-type="standard"
+        data-size="large"
+        data-theme="outline"
+        data-text="sign_in_with"
+        data-shape="rectangular"
+        data-logo_alignment="left">
+    </div>
+```
+
+The YOUR_GOOGLE_CLIENT_ID is the id supplayed for Google and is the endpoint to validate de email and token return for the google verification.
+The secund div is the button configuration.
+
 
 ## loginGoogle.js
 
