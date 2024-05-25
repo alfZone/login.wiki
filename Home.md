@@ -228,31 +228,14 @@ The `ControllerLoginGoogle` must be added to the site controllers. This controll
 
 `//Autenticação`
 
-`Route::get(['set' => '/autenticacao/getAutentication', 'as' => 'users.getAutentication'], 'ControllerUser@getAutentication');`
+`Route::get(['set' => '/autenticacao/getAutentication', 'as' => 'LoginGoogle.getAutentication'], 'ControllerLoginGoogle@getAutentication');`
 
-`Route::get(['set' => '/autenticacao/logout', 'as' => 'users.logout'], 'ControllerUser@logout');`
+`Route::get(['set' => '/autenticacao/logout', 'as' => 'LoginGoogle.logout'], 'ControllerLoginGoogle@logout');`
 
-`Route::get('/validacaoLogin', function(){  require _CAMINHO_ADMIN. "valida.php";});`
+`Route::get(['set' => '/autenticacao/validacaoLogin', 'as' => 'LoginGoogle.logout'], 'ControllerLoginGoogle@validaLogin');`
 
-`Route::post('/validacaoLogin', function(){  require _CAMINHO_ADMIN. "valida.php";});`
-
-
-
-# index.html OLDOLDODL
-
-The logged page must have two HTML elements to recebe user photo and name.
-
- `<img src="https://www.esmonserrate.org/images/user.png" alt="AdminLTE Logo" id="photo" class="brand-image img-circle elevation-3" style="opacity: .8">`
-
- `<span class="brand-text font-weight-light" ><small id="name">Administração</small></span>`
+`Route::post(['set' => '/autenticacao/validacaoLogin', 'as' => 'LoginGoogle.logout'], 'ControllerLoginGoogle@validaLogin');`
 
 
-And need also a call to the script for update the elements
 
-`<script src="/js/code/valida.js"></script>`
-
-  `<script>`
-    `renderAutentica();`
-  `</script>`
-
-
+# Other classes
