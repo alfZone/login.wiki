@@ -70,6 +70,43 @@ define("_BDPASS", 'PASSBD');
 define("_BD", 'BDNAME');
 ```
 
+## config.js
+
+In the `/js/code/` folder, there are two important files: `config.js` and `loginGoogle.js`.
+`config.js` is a configuration file that provides paths for JavaScript redirection to the API.
+
+```
+class config {
+
+
+  constructor() {}
+
+  get url() {
+    return window.location.protocol + "//" + window.location.host + "/";
+  }
+
+  get urlRenderAutentication() {
+    return this.url + "/public/autenticacao/getAutentication";
+  }
+
+  get urlLogout() {
+    return this.url + "/public/autenticacao/logout";
+  }
+
+  get urlLogin() {
+    return this.url + "/public/admin/login";
+  }
+}
+```
+
+Three main paths:
+* `urlRenderAuthentication()` - The path for the validation endpoint.
+* `urlLogout()` - The path for logging out of the session.
+* `urlLogin()` - The path for the login page.
+
+
+
+
 
 ## loginGoogle.js
 
