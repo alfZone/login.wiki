@@ -212,6 +212,7 @@ for exemple:
 
 "loginGoogle" => 'SELECT id, nameOfUser as name FROM tableUsers WHERE block=0 order by nameOfUser '
 
+**b.** The Authentication class can be modified if you want to change the number of session variables.
 
 # ControllerUser.php
  
