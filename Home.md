@@ -110,32 +110,77 @@ Three main paths:
 
 ## loginGoogle.js
 
-Google associates the creation of the authentication token with the domain where the application is running. This is done at https://console.cloud.google.com/apis/dashboard, where you need to create credentials for Google authentication. During this process, two parameters are provided: 
-* the client ID, which must be added to `loginGoogle.js`, and 
-* the client secret, which is used to decode the token and should not be visible to the site's clients, as it must run on the server. 
+`loginGoogle` is a class that provides three methods to be included on pages for specific purposes:
 
-In the loginGoogle.js file, the Google ID that authorizes authentication on the domain needs to be provided.
+* `renderAutentica()` - Retrieves user authentication information to render on a page, displaying the user's name and photo (#name and #photo). If there is no authenticated user, the script redirects to the login page.
+* `verificaAutentica()` - Verifies if a user is authenticated; if not, redirects to the login page. This is useful for pages that only allow registered users.
+`logout()` - Performs a system logout, destroying the session variables.
+
+At the end of the script, an instance of the class is created and the user authentication rendering is executed.
+
+
 
 ```
+class loginGoogle {
+    
+
+  constructor() {
+    this.c=new config();
+  }
+  
+  
+//render the authenticated user information
+  async renderAutentica(){
+
+    //console.log("ver");
+    const response = await fetch(this.c.urlRenderAutentication)
+    const lv = await response.json()
+    for (const v of lv) {
+      if (v.user!== null){
+         document.getElementById("photo").setAttribute("src", v.foto)
+         document.getElementById("name").innerHTML =v.nome
+      }else{
+        window.location.href = this.c.urlLogin;
+      }
+      
+    }
+   
+  }
+
+  //check if there is an authenticated user
+  async verificaAutentica(){
+
+    const response = await fetch(this.c.urlRenderAutentication)
+    const lv = await response.json()
+    for (const v of lv) {
+      if (v.user!== null){
+        //dfdsfdsfsdf
+      }else{
+        window.location.href = this.c.urlLogin;
+      }
+      
+    }
+   
+  }
+  
+    async logout(){
+
+      const response = await fetch(this.c.urlLogout);
+      window.location.href = this.c.urlLogin;
+   
+  }
+  
+}
+
 window.onload = function() {
   var lg = new loginGoogle();
-  google.accounts.id.initialize({
-    client_id: "ID_GOOGLE_CLIENTE",
-    callback: lg.handleCredentialResponse
-  });
-  google.accounts.id.renderButton(
-    document.getElementById("buttonDiv"), //name of the div within the button
-    {
-      theme: "filled_blue",
-      size: "large"
-    } // customization attributes
-  );
-  google.accounts.id.prompt(); // also display the One Tap dialog
+  
+  //lg.verificaAutentica();
+  lg.renderAutentica();
 }
+
 ```
 
-
-In line 36, in` $.post('/api/loginValidation', data, function(response)`, you should specify the API that validates the token and email for authentication validation.
 
 ## classes Users and Authentication
 
