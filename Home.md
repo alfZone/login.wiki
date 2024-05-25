@@ -239,3 +239,7 @@ The `ControllerLoginGoogle` must be added to the site controllers. This controll
 
 
 # Other classes
+
+The `classes/google` folder must be copied because it includes classes to manage Google login. It contains a minimal class to support GoogleClient.
+
+The `vendor` folder must also be copied as it includes math classes necessary for decoding Google tokens.
