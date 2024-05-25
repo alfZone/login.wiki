@@ -214,21 +214,13 @@ for exemple:
 
 **b.** The Authentication class can be modified if you want to change the number of session variables.
 
-# ControllerUser.php
+# ControllerLoginGoogle.php
  
-The controllerUser must be added to the site controllers. The controller has several methods to perform various operations. We explain only the two indispensable for this purpose
+The `ControllerLoginGoogle` must be added to the site controllers. This controller has several methods to perform various operations. Here, we explain only the three indispensable methods for this purpose:
 
-* `getAutentication()` - Read session variables to get loggod user credentials on system
-* `logout()` - Destroy session variables to remove authetication
-
-# Valida.js
-
-A js file (chat.js) must be added to /js/code folder to provide funcions to do all the task needed tor the system. Valida means validation in Portuguese. In the javasecrip file we have 4 functions:
-
-* `const verificaAutentica = async ()` - checks if a user is logged into the system. If it fails, send it to the "error.html" page.
-* `const renderAutentica= async ()` - checks if a user is logged into the system. If it's the photo and the name of the update. If it fails, send it to the "error.html" page.
-* `function logout()` - Perform a logout of the system and send to the page "notlogged.html".
-* `function signOut()` - Perform a logout from google authetication. 
+* `validaLogin()` - Validates the Google Token, extracts the email from it, and verifies if that email exists in the Users table in the database and is a valid user.
+* `getAutentication()` - Reads session variables to get the logged-in user credentials in the system.
+* `logout()` - Destroys session variables to remove authentication.
 
 # Routes
 
