@@ -204,13 +204,13 @@ The User and Authentication classes may already exist in your project. Be carefu
 
 **a.** The Users class must have a mysql statement to display a list of valid users for the site
 
-"listOfUsers" => 'SELECT id, name FROM tableUsers WHERE block=0 order by name'
+"loginGoogle" => 'SELECT `id`, `email`, `name`, `type`  FROM `authUser` WHERE `email`=:email and active=1'
 
-If name is't the name of the field for users name mask as name for more compatability
+If name isn't the name of the field for the user's name, mask it as name for better compatibility.
 
 for exemple:
 
-"listOfUsers" => 'SELECT id, nameOfUser as name FROM tableUsers WHERE block=0 order by nameOfUser '
+"loginGoogle" => 'SELECT id, nameOfUser as name FROM tableUsers WHERE block=0 order by nameOfUser '
 
 
 # ControllerUser.php
