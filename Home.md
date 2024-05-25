@@ -181,6 +181,16 @@ window.onload = function() {
 
 ```
 
+## Internal Model
+
+The following image shows how routes, controllers, and classes work together to provide authentication management.
+
+The API for authentication management is defined in the router.php file. The ControllerLoginGoogle.php controller is invoked from the API endpoints and uses classes to manage sessions and the database.
+
+The Authentication.php manages session variables to store user information.
+Users.php accesses the Users table in the database.
+
+![routes_controller_class_login drawio](https://github.com/alfZone/login/assets/47450247/47f8e29b-809e-4fa1-bd48-5b194e526332)
 
 ## classes Users and Authentication
 
