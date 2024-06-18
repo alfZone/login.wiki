@@ -134,7 +134,6 @@ class loginGoogle {
 //render the authenticated user information
   async renderAutentica(){
 
-    //console.log("ver");
     const response = await fetch(this.c.urlRenderAutentication)
     const lv = await response.json()
     for (const v of lv) {
