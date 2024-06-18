@@ -19,6 +19,8 @@ The `index.html` file is an example of a login page. It includes a JavaScript sc
 
 Additionally, 2 divs for configure your app identity by following the instructions provided at [Google Identity Services documentation](https://developers.google.com/identity/gsi/web/guides/display-button?hl=pt-br).
 
+To create an account use the link [Google Console](https://console.cloud.google.com/apis/dashboard)
+
 ```
 <div id="g_id_onload"
         data-client_id="YOUR_GOOGLE_CLIENT_ID"
