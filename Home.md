@@ -63,7 +63,7 @@ define("_SERVER", 'localhost');
 define("_SITE", 'Login Google');
 define("_DOMINIO", '....');
 
-//Database credentiails
+//Google Cliente ID
 define("_GOOGLEID", 'YOUR_GOOGLE_CLIENT_ID');
 
 //Database credentiails
