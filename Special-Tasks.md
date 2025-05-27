@@ -14,7 +14,7 @@ in `public $instrucaoSQL = array`
 
 To update the user image to the google account image, you need to uncomment 5 lines in getAthentication()
 
-`public function getAutentication(){
+```public function getAutentication(){
     $aut=new Authentication();
     $aut->getAuthentication();
     //uncomment the next 5 lines for update google photo on database
@@ -25,7 +25,7 @@ To update the user image to the google account image, you need to uncomment 5 li
     }
     
     echo $aut->webService();
- 	}`  
+ 	}```
 
 ## 3. Change class Authentication
 
