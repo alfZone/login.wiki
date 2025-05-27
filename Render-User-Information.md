@@ -1,4 +1,4 @@
-If you want to change de user information (logged user) on the top of site um need to add this code in every page you want to change
+If you want to change the logged-in user information at the top of the site, you need to add the following code on every page where you want this to happen:
 
 ```
 <script src="/js/loginGoogle.js"></script>
