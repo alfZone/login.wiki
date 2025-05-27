@@ -25,7 +25,8 @@ To update the user image to the google account image, you need to uncomment 5 li
     }
     
     echo $aut->webService();
- 	}```
+ 	}
+```
 
 ## 3. Change class Authentication
 
