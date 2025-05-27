@@ -8,7 +8,7 @@ If you want to change the logged-in user information at the top of the site, you
     </script>
 ```
 
-On te topo um need to include two ids for the name and the photo.
+At the top of the page, you also need to include two HTML elements with the following IDs for the user’s name and profile photo:
 
 ```
 <span id="player-name"><a href="/pb/User/settings/info" **id="name**">alfZinhoddd</a></span>
