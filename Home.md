@@ -201,27 +201,6 @@ Users.php accesses the Users table in the database.
 
 ![routes_controller_class_login drawio](https://github.com/alfZone/login/assets/47450247/47f8e29b-809e-4fa1-bd48-5b194e526332)
 
-## classes Users and Authentication
-
-The two class Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
-
-`namespace classes\db;`
-
-`use classes\db\LayerDB;`
-
-The User and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.
-
-**a.** The Users class must have a mysql statement to display a list of valid users for the site
-
-"loginGoogle" => 'SELECT `id`, `email`, `name`, `type`  FROM `authUser` WHERE `email`=:email and active=1'
-
-If name isn't the name of the field for the user's name, mask it as name for better compatibility.
-
-for exemple:
-
-"loginGoogle" => 'SELECT id, nameOfUser as name FROM tableUsers WHERE block=0 order by nameOfUser '
-
-**b.** The Authentication class can be modified if you want to change the number of session variables.
 
 # ControllerLoginGoogle.php
  
@@ -230,6 +209,23 @@ The `ControllerLoginGoogle` must be added to the site controllers. This controll
 * `validaLogin()` - Validates the Google Token, extracts the email from it, and verifies if that email exists in the Users table in the database and is a valid user.
 * `getAutentication()` - Reads session variables to get the logged-in user credentials in the system.
 * `logout()` - Destroys session variables to remove authentication.
+
+the method getUserbyEmail must be changed according with your database table for users
+
+```
+public function getUserbyEmail($email, $json = true)
+  {
+    $p['email'] = $email;
+    $user = $this->database->getData("SELECT `Processo` as id, `Nome` as name, `Email` as email,  `DC` as type, `ativo` FROM `users` WHERE email=:email and ativo=1", $p);
+    if ($json) {
+      echo json_encode($user);
+    } else {
+      return $user;
+    }
+  }
+```
+
+Change de SQL command for search un email on database. For everithing works fine should return `id, name, email and type`
 
 # Routes
 
