@@ -210,9 +210,9 @@ The `ControllerLoginGoogle` must be added to the site controllers. This controll
 * `getAutentication()` - Reads session variables to get the logged-in user credentials in the system.
 * `logout()` - Destroys session variables to remove authentication.
 
-the method getUserbyEmail must be changed according with your database table for users
+the method `getUserbyEmail` must be changed according to your database users table.
 
-```
+```php
 public function getUserbyEmail($email, $json = true)
   {
     $p['email'] = $email;
@@ -225,7 +225,7 @@ public function getUserbyEmail($email, $json = true)
   }
 ```
 
-Change de SQL command for search un email on database. For everithing works fine should return `id, name, email and type`
+Change de SQL command to search for an email in the database. For everything work properly it should return `id, name, email` and `type`
 
 # Routes
 
