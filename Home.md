@@ -57,8 +57,10 @@ define("_CAMINHO_CLASSES", "../classes/");
 define("_CAMINHO_ADMIN", "../admin/");
 define("_CAMINHO_IMAGENS", "...");
 
-**define("_CAMINHO_LOGIN", "/public/admin/login");**
-**define("_CAMINHO_BACKEND", "/public/admin/in");**
+// =================== IMPORTANTE ===================
+define("_CAMINHO_LOGIN", "/public/admin/login");
+define("_CAMINHO_BACKEND", "/public/admin/in");
+// ==================================================
 
 
 define("_AUTORES", 'alf');
@@ -67,8 +69,10 @@ define("_SERVER", 'localhost');
 define("_SITE", 'Login Google');
 define("_DOMINIO", '....');
 
+// =================== IMPORTANTE ===================
 //Google Cliente ID
-<strong>define("_GOOGLEID", 'YOUR_GOOGLE_CLIENT_ID');</strong>
+define("_GOOGLEID", 'YOUR_GOOGLE_CLIENT_ID');
+// ==================================================
 
 //Database credentiails
 define("_BDUSER", 'BDUSER');
