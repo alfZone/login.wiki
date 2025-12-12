@@ -41,6 +41,8 @@ To create an account use the link [Google Console](https://console.cloud.google.
 
 The `YOUR_GOOGLE_CLIENT_ID` is the ID provided by Google. It is used as the endpoint to validate the email and token returned from Google's verification process.
 
+`https://your.domain/your_login_endpoint` is the page responsable to validate the email (in this default code is `/public/autenticacao/validacaoLogin`)
+
 The second div contains the button configuration.
 
 ## config.php
