@@ -57,7 +57,7 @@ define("_CAMINHO_CLASSES", "../classes/");
 define("_CAMINHO_ADMIN", "../admin/");
 define("_CAMINHO_IMAGENS", "...");
 
-**define("_CAMINHO_LOGIN", "/public/admin/login");**
+** define("_CAMINHO_LOGIN", "/public/admin/login"); **
 **define("_CAMINHO_BACKEND", "/public/admin/in");**
 
 
