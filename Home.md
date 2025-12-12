@@ -22,6 +22,8 @@ Additionally, 2 divs for configure your app identity by following the instructio
 To create an account use the link [Google Console](https://console.cloud.google.com/apis/dashboard)
 
 ```
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+
 <div id="g_id_onload"
         data-client_id="YOUR_GOOGLE_CLIENT_ID"
         data-login_uri="https://your.domain/your_login_endpoint"
