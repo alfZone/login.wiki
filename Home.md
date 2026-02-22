@@ -2,6 +2,8 @@
 
 In this repository, we provide two classes for simple login (username and password) and login with Google.
 
+![alt](https://github.com/alfZone/login/blob/main/images/loginsimple.drawio.png)
+
 # Installation
 
 Inside the `src` folder, you will find the folders and files that need to be copied into your project.
