@@ -29,16 +29,16 @@ Inside the `src` folder, you will find the folders and files that need to be cop
 update the paths in /js/code/config.js
 
 ```js
-get urlRenderAutentication() {
-      return  this.url + "/public/autenticacao/getAutentication";
+    get urlRenderAutentication() {
+      return  this.url + "PATH_TO_GET_AUTHETICATION";
     }
 
     get urlLogout() {
-      return this.url + "/public/autenticacao/logout";
+      return this.url + "PATH_TO_LOGOUT";
     }
 
     get urlLogin() {
-      return this.url + "/public/admin/login";
+      return this.url + "PATH_TO_LOGIN";
     }
 ```
 
