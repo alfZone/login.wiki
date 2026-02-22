@@ -1,30 +1,28 @@
-# Introdution
+# Introduction
 
-On this repository we have two classes for simple login or login with the google.
+In this repository, we provide two classes for simple login (username and password) and login with Google.
 
+## Installation
 
-## Instalation 
+Inside the `src` folder, you will find the folders and files that need to be copied into your project.
 
-On the src folder therar are the folders and files to be copy in your project. 
-
-* Admin (optional) -  There is an exemple of tableDB for you project. See tableDB to furder explantions
-* app - in this folder we provide 3 controles for manager users (optional), simple login (user and pass) and google login. Copy the folder to the root directory of your project
-* classes - there are 3 folder inside. Copy authentication and google to the classes folther of you project. View if in you site already exists those forders: 
-** authentication -  classes to manager authentication and users
-** db (optional) - decrept classe
-** google - classe login google.
-* images (optional) -  some images that can be use in your project
-* js/code - 4 files to be copy into the /js/code folder of you project. 
-** Config,js is the configuration file for the login with the paths for validate login, logout and other actions. 
-** jwt-decode.js -  is usede to encrepted and decripeted the google message with user data.
-** login.js -  a classe for single login
-** loginGoogle.js -  a classe for login google
-* routes (optional) -  there is the routes to be add to yu project for validation.
-* templates (option) - and sample of login form
-* vender -  an pack of files need for loginGoogle.
-* config.php (optional) - informatio to be add to you config.php file
-* index.html (optional) - a sample of login form
-
+- **Admin (optional)** – Contains an example of a `tableDB` for your project. See `tableDB` for further explanations.
+- **app** – This folder contains three controllers for managing users (optional), simple login (user and password), and Google login. Copy the folder to the root directory of your project.
+- **classes** – Contains three subfolders. Copy the `authentication` and `google` folders into the `classes` folder of your project. Check if these folders already exist in your site:
+  - **authentication** – Classes for managing authentication and users.
+  - **db (optional)** – Decrypt class.
+  - **google** – Google login class.
+- **images (optional)** – Some images that can be used in your project.
+- **js/code** – Contains 4 files that should be copied into the `/js/code` folder of your project:
+  - **Config.js** – Configuration file for login, with paths for validating login, logout, and other actions.
+  - **jwt-decode.js** – Used to encrypt and decrypt the Google message containing user data.
+  - **login.js** – Class for simple login.
+  - **loginGoogle.js** – Class for Google login.
+- **routes (optional)** – Routes to be added to your project for validation.
+- **templates (optional)** – A sample login form.
+- **vendor** – A set of files required for Google login.
+- **config.php (optional)** – Information to be added to your `config.php` file.
+- **index.html (optional)** – A sample login form.
 
 
 
