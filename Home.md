@@ -2,7 +2,7 @@
 
 In this repository, we provide two classes for simple login (username and password) and login with Google.
 
-## Installation
+# Installation
 
 Inside the `src` folder, you will find the folders and files that need to be copied into your project.
 
@@ -24,5 +24,22 @@ Inside the `src` folder, you will find the folders and files that need to be cop
 - **config.php (optional)** – Information to be added to your `config.php` file.
 - **index.html (optional)** – A sample login form.
 
+# Configuration
+
+update the paths in /js/code/config.js
+
+```js
+get urlRenderAutentication() {
+      return  this.url + "/public/autenticacao/getAutentication";
+    }
+
+    get urlLogout() {
+      return this.url + "/public/autenticacao/logout";
+    }
+
+    get urlLogin() {
+      return this.url + "/public/admin/login";
+    }
+```
 
 
