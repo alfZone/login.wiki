@@ -82,32 +82,25 @@ Route::get(['set' => 'PATH_TO_VALIDATE_LOGIN_SIMPLE', 'as' => 'LoginSimples.vali
 Route::post(['set' => 'PATH_TO_VALIDATE_LOGIN_SIMPLE', 'as' => 'LoginSimples.validaLogin'], 'ControllerLoginSimples@validaLogin');
 ```
 
-## 4. Change form login.html
+## 4. Update the Login Form
 
-In the login form be segure that you have a form with action="PATH_TO_VALIDATE_LOGIN_SIMPLE" and method="POST" and the elements user and passw to be validate.
+In your `login.html` file, make sure you have a form with the following requirements:
+
+action attribute pointing to your `PATH_TO_VALIDATE_LOGIN_SIMPLE`
+
+`method="POST"`
+
+Input fields for `user` and `passw` to be validated
 
 ```html
-<!-- Formulário de Login -->
-        <form id="loginForm" action="PATH_TO_VALIDATE_LOGIN_SIMPLE" method="post">
-          <div class="form-floating">
-            <input type="email" class="form-control" id="email" name="user" placeholder="nome@exemplo.com" required />
-            <label><i class="bi bi-envelope me-2"></i>Email</label>
-          </div>
-
-          <div class="form-floating">
-            <input type="password" class="form-control" id="password" name="passw" placeholder="Password" required />
-            <label><i class="bi bi-lock me-2"></i>Password</label>
-          </div>
-
-          <div class="links-row">
-            <label class="remember-me"> <input type="checkbox" checked /> Lembrar-me </label>
-            <a href="recuperar-password.html" class="forgot-password">Esqueceu a password?</a>
-          </div>
-
-          <button type="submit" class="btn-login" id="btnLogin">
-            <span class="spinner" id="loginSpinner"></span>
-            <span>Entrar</span>
-          </button>
-        </form>
+<form action="YOUR_PATH_TO_VALIDATE_LOGIN_SIMPLE" method="POST">
+    <label for="user">Username:</label>
+    <input type="text" id="user" name="user" required>
+    
+    <label for="passw">Password:</label>
+    <input type="password" id="passw" name="passw" required>
+    
+    <button type="submit">Login</button>
+</form>
 
 ```
