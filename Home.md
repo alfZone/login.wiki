@@ -46,7 +46,7 @@ get urlLogin() {
 
 ## 2. Configure the PHP Settings
 
-Add the following information to your config.php file:
+Add the following information to your ``config.php`` file:
 
 ```php
 //ID GOODLE
@@ -105,7 +105,7 @@ Input fields for `user` and `passw` to be validated
 
 ```
 
-5. Update ControllerLoginSimple.php
+5. Update ``ControllerLoginSimple.php``
 
 On the getUserByUserPass update de SQL line according to your database
 
