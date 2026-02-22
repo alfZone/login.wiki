@@ -26,23 +26,46 @@ Inside the `src` folder, you will find the folders and files that need to be cop
 
 # Configuration
 
-update the paths in /js/code/config.js
+## 1. Update the JavaScript Configuration
+
+Update the paths in `/js/code/config.js`:
 
 ```js
-    get urlRenderAutentication() {
-      return  this.url + "PATH_TO_GET_AUTHETICATION";
-    }
+get urlRenderAutentication() {
+    return this.url + "YOUR_PATH_TO_GET_AUTHENTICATION";
+}
 
-    get urlLogout() {
-      return this.url + "PATH_TO_LOGOUT";
-    }
+get urlLogout() {
+    return this.url + "YOUR_PATH_TO_LOGOUT";
+}
 
-    get urlLogin() {
-      return this.url + "PATH_TO_LOGIN";
-    }
+get urlLogin() {
+    return this.url + "YOUR_PATH_TO_LOGIN";
+}
 ```
 
-add the this routes on  /routes/routes.php and replace the captions path for you preferences
+## 2. Configure the PHP Settings
+
+Add the following information to your config.php file:
+
+```php
+//ID GOODLE
+define("_GOOGLEID", 'YOUR_GOOGLE_CLIENT_ID');
+
+
+define("_PATH_TO_LOGIN", "/public/admin/login");
+define("_PATH_TO_BACKEND", "/public/admin");
+
+```
+Google Client ID Configuration
+The `YOUR_GOOGLE_CLIENT_ID` must be configured in your app identity by following the instructions provided in the [Google Identity Services documentation](https://developers.google.com/identity/gsi/web/guides/display-button?hl=pt-br).
+
+To create an account or access your credentials, use the [Google Cloud Console](https://console.cloud.google.com/apis/dashboard).
+
+
+## 3. Add the Routes
+
+Add these routes to `/routes/routes.php` and replace the placeholder paths with your preferred ones:
 
 ```php
 //Authentication
