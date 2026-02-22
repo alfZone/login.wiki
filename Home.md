@@ -104,3 +104,15 @@ Input fields for `user` and `passw` to be validated
 </form>
 
 ```
+
+5. Update ControllerLoginSimple.php
+
+On the getUserByUserPass update de SQL line according to your database
+
+```sql
+
+SELECT `id`, `nome`, `email`, `passw`, `gmail`, `ativo`, `adm` FROM `colUtilizador` 
+                                  WHERE `ativo`=1 and  email=:user and passw=:passw
+```
+
+
